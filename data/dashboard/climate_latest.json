@@ -4,84 +4,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 7.8,
     "temp_c": 13.1,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Addis Ababa",
     "date": "2025-12-01",
     "rainfall_mm": 19.5,
     "temp_c": 14.8,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Addis Ababa",
     "date": "2026-01-01",
     "rainfall_mm": 11.8,
     "temp_c": 15.2,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Addis Ababa",
     "date": "2026-02-01",
     "rainfall_mm": 9.5,
     "temp_c": 17.9,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Addis Ababa",
     "date": "2026-03-01",
     "rainfall_mm": 143.5,
     "temp_c": 17.4,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Addis Ababa",
     "date": "2026-04-01",
     "rainfall_mm": 69.6,
     "temp_c": 17.0,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Addis Ababa",
     "date": "2026-05-01",
     "rainfall_mm": 40.9,
     "temp_c": 18.6,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Addis Ababa",
     "date": "2026-06-01",
     "rainfall_mm": 36.0,
     "temp_c": 19.4,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Addis Ababa",
     "date": "2026-07-01",
     "rainfall_mm": 278.4,
     "temp_c": 18.0,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Addis Ababa",
     "date": "2026-08-01",
     "rainfall_mm": 290.2,
     "temp_c": 16.6,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Addis Ababa",
     "date": "2026-09-01",
     "rainfall_mm": 705.0,
     "temp_c": 16.1,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Addis Ababa",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Addis Ababa",
@@ -95,84 +95,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 0.3,
     "temp_c": 26.8,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Afar",
     "date": "2025-12-01",
     "rainfall_mm": 11.5,
     "temp_c": 26.0,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Afar",
     "date": "2026-01-01",
     "rainfall_mm": 1.2,
     "temp_c": 24.8,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Afar",
     "date": "2026-02-01",
     "rainfall_mm": 0.6,
     "temp_c": 26.6,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Afar",
     "date": "2026-03-01",
     "rainfall_mm": 54.2,
     "temp_c": 29.1,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Afar",
     "date": "2026-04-01",
     "rainfall_mm": 82.5,
     "temp_c": 30.2,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Afar",
     "date": "2026-05-01",
     "rainfall_mm": 3.4,
     "temp_c": 33.9,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Afar",
     "date": "2026-06-01",
     "rainfall_mm": 9.3,
     "temp_c": 35.6,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Afar",
     "date": "2026-07-01",
     "rainfall_mm": 8.4,
     "temp_c": 36.2,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Afar",
     "date": "2026-08-01",
     "rainfall_mm": 78.7,
     "temp_c": 34.8,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Afar",
     "date": "2026-09-01",
     "rainfall_mm": 98.1,
     "temp_c": 33.5,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Afar",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Afar",
@@ -186,84 +186,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 35.7,
     "temp_c": 17.3,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Amhara",
     "date": "2025-12-01",
     "rainfall_mm": 13.3,
     "temp_c": 17.1,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Amhara",
     "date": "2026-01-01",
     "rainfall_mm": 0.6,
     "temp_c": 18.3,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Amhara",
     "date": "2026-02-01",
     "rainfall_mm": 1.4,
     "temp_c": 20.6,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Amhara",
     "date": "2026-03-01",
     "rainfall_mm": 29.4,
     "temp_c": 21.3,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Amhara",
     "date": "2026-04-01",
     "rainfall_mm": 61.2,
     "temp_c": 22.6,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Amhara",
     "date": "2026-05-01",
     "rainfall_mm": 113.5,
     "temp_c": 22.6,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Amhara",
     "date": "2026-06-01",
     "rainfall_mm": 69.6,
     "temp_c": 22.4,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Amhara",
     "date": "2026-07-01",
     "rainfall_mm": 288.0,
     "temp_c": 19.7,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Amhara",
     "date": "2026-08-01",
     "rainfall_mm": 561.4,
     "temp_c": 18.8,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Amhara",
     "date": "2026-09-01",
     "rainfall_mm": 201.6,
     "temp_c": 18.9,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Amhara",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Amhara",
@@ -277,84 +277,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 63.3,
     "temp_c": 23.1,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2025-12-01",
     "rainfall_mm": 5.9,
     "temp_c": 23.2,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-01-01",
     "rainfall_mm": 5.0,
     "temp_c": 25.2,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-02-01",
     "rainfall_mm": 4.5,
     "temp_c": 27.4,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-03-01",
     "rainfall_mm": 12.7,
     "temp_c": 28.9,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-04-01",
     "rainfall_mm": 96.9,
     "temp_c": 27.9,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-05-01",
     "rainfall_mm": 148.2,
     "temp_c": 26.9,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-06-01",
     "rainfall_mm": 259.8,
     "temp_c": 25.0,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-07-01",
     "rainfall_mm": 236.8,
     "temp_c": 23.5,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-08-01",
     "rainfall_mm": 568.2,
     "temp_c": 23.7,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-09-01",
     "rainfall_mm": 189.0,
     "temp_c": 24.6,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Benishangul-Gumuz",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Benishangul-Gumuz",
@@ -368,84 +368,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 6.9,
     "temp_c": 18.5,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Dire Dawa",
     "date": "2025-12-01",
     "rainfall_mm": 41.9,
     "temp_c": 19.0,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Dire Dawa",
     "date": "2026-01-01",
     "rainfall_mm": 9.3,
     "temp_c": 18.2,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Dire Dawa",
     "date": "2026-02-01",
     "rainfall_mm": 5.6,
     "temp_c": 20.3,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Dire Dawa",
     "date": "2026-03-01",
     "rainfall_mm": 143.2,
     "temp_c": 21.8,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Dire Dawa",
     "date": "2026-04-01",
     "rainfall_mm": 81.6,
     "temp_c": 22.1,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Dire Dawa",
     "date": "2026-05-01",
     "rainfall_mm": 87.1,
     "temp_c": 22.9,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Dire Dawa",
     "date": "2026-06-01",
     "rainfall_mm": 21.6,
     "temp_c": 23.2,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Dire Dawa",
     "date": "2026-07-01",
     "rainfall_mm": 106.0,
     "temp_c": 23.2,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Dire Dawa",
     "date": "2026-08-01",
     "rainfall_mm": 138.9,
     "temp_c": 22.0,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Dire Dawa",
     "date": "2026-09-01",
     "rainfall_mm": 190.2,
     "temp_c": 21.7,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Dire Dawa",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Dire Dawa",
@@ -459,84 +459,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 39.6,
     "temp_c": 26.0,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Gambela",
     "date": "2025-12-01",
     "rainfall_mm": 36.0,
     "temp_c": 27.2,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Gambela",
     "date": "2026-01-01",
     "rainfall_mm": 7.4,
     "temp_c": 29.1,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Gambela",
     "date": "2026-02-01",
     "rainfall_mm": 24.1,
     "temp_c": 30.8,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Gambela",
     "date": "2026-03-01",
     "rainfall_mm": 43.4,
     "temp_c": 30.3,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Gambela",
     "date": "2026-04-01",
     "rainfall_mm": 71.7,
     "temp_c": 29.2,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Gambela",
     "date": "2026-05-01",
     "rainfall_mm": 235.6,
     "temp_c": 27.0,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Gambela",
     "date": "2026-06-01",
     "rainfall_mm": 172.5,
     "temp_c": 25.5,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Gambela",
     "date": "2026-07-01",
     "rainfall_mm": 151.6,
     "temp_c": 24.5,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Gambela",
     "date": "2026-08-01",
     "rainfall_mm": 146.9,
     "temp_c": 25.4,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Gambela",
     "date": "2026-09-01",
     "rainfall_mm": 154.8,
     "temp_c": 26.8,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Gambela",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Gambela",
@@ -550,84 +550,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 6.9,
     "temp_c": 18.5,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Harari",
     "date": "2025-12-01",
     "rainfall_mm": 41.9,
     "temp_c": 19.0,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Harari",
     "date": "2026-01-01",
     "rainfall_mm": 9.3,
     "temp_c": 18.2,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Harari",
     "date": "2026-02-01",
     "rainfall_mm": 5.6,
     "temp_c": 20.3,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Harari",
     "date": "2026-03-01",
     "rainfall_mm": 143.2,
     "temp_c": 21.8,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Harari",
     "date": "2026-04-01",
     "rainfall_mm": 81.6,
     "temp_c": 22.1,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Harari",
     "date": "2026-05-01",
     "rainfall_mm": 87.1,
     "temp_c": 22.9,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Harari",
     "date": "2026-06-01",
     "rainfall_mm": 21.6,
     "temp_c": 23.2,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Harari",
     "date": "2026-07-01",
     "rainfall_mm": 106.0,
     "temp_c": 23.2,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Harari",
     "date": "2026-08-01",
     "rainfall_mm": 138.9,
     "temp_c": 22.0,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Harari",
     "date": "2026-09-01",
     "rainfall_mm": 190.2,
     "temp_c": 21.7,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Harari",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Harari",
@@ -641,84 +641,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 8.7,
     "temp_c": 18.6,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Oromia",
     "date": "2025-12-01",
     "rainfall_mm": 26.7,
     "temp_c": 19.8,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Oromia",
     "date": "2026-01-01",
     "rainfall_mm": 6.2,
     "temp_c": 19.2,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Oromia",
     "date": "2026-02-01",
     "rainfall_mm": 3.9,
     "temp_c": 21.5,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Oromia",
     "date": "2026-03-01",
     "rainfall_mm": 161.5,
     "temp_c": 21.1,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Oromia",
     "date": "2026-04-01",
     "rainfall_mm": 88.5,
     "temp_c": 21.0,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Oromia",
     "date": "2026-05-01",
     "rainfall_mm": 50.8,
     "temp_c": 22.6,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Oromia",
     "date": "2026-06-01",
     "rainfall_mm": 27.6,
     "temp_c": 23.9,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Oromia",
     "date": "2026-07-01",
     "rainfall_mm": 72.2,
     "temp_c": 23.7,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Oromia",
     "date": "2026-08-01",
     "rainfall_mm": 131.1,
     "temp_c": 22.2,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Oromia",
     "date": "2026-09-01",
     "rainfall_mm": 212.1,
     "temp_c": 21.2,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Oromia",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Oromia",
@@ -732,84 +732,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 31.8,
     "temp_c": 18.7,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "SNNP",
     "date": "2025-12-01",
     "rainfall_mm": 82.1,
     "temp_c": 19.8,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "SNNP",
     "date": "2026-01-01",
     "rainfall_mm": 11.5,
     "temp_c": 20.6,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "SNNP",
     "date": "2026-02-01",
     "rainfall_mm": 21.0,
     "temp_c": 23.3,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "SNNP",
     "date": "2026-03-01",
     "rainfall_mm": 370.8,
     "temp_c": 20.6,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "SNNP",
     "date": "2026-04-01",
     "rainfall_mm": 316.8,
     "temp_c": 20.8,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "SNNP",
     "date": "2026-05-01",
     "rainfall_mm": 110.7,
     "temp_c": 20.5,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "SNNP",
     "date": "2026-06-01",
     "rainfall_mm": 45.0,
     "temp_c": 20.2,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "SNNP",
     "date": "2026-07-01",
     "rainfall_mm": 209.6,
     "temp_c": 19.9,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "SNNP",
     "date": "2026-08-01",
     "rainfall_mm": 109.1,
     "temp_c": 20.1,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "SNNP",
     "date": "2026-09-01",
     "rainfall_mm": 145.2,
     "temp_c": 20.8,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "SNNP",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "SNNP",
@@ -823,84 +823,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 62.4,
     "temp_c": 14.6,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Sidama",
     "date": "2025-12-01",
     "rainfall_mm": 59.5,
     "temp_c": 15.1,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Sidama",
     "date": "2026-01-01",
     "rainfall_mm": 8.4,
     "temp_c": 15.3,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Sidama",
     "date": "2026-02-01",
     "rainfall_mm": 5.6,
     "temp_c": 17.5,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Sidama",
     "date": "2026-03-01",
     "rainfall_mm": 470.6,
     "temp_c": 16.4,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Sidama",
     "date": "2026-04-01",
     "rainfall_mm": 236.7,
     "temp_c": 16.3,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Sidama",
     "date": "2026-05-01",
     "rainfall_mm": 134.8,
     "temp_c": 16.2,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Sidama",
     "date": "2026-06-01",
     "rainfall_mm": 27.3,
     "temp_c": 15.9,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Sidama",
     "date": "2026-07-01",
     "rainfall_mm": 208.6,
     "temp_c": 15.9,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Sidama",
     "date": "2026-08-01",
     "rainfall_mm": 96.1,
     "temp_c": 15.5,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Sidama",
     "date": "2026-09-01",
     "rainfall_mm": 244.8,
     "temp_c": 15.8,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Sidama",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Sidama",
@@ -914,84 +914,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 2.1,
     "temp_c": 18.2,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Somali",
     "date": "2025-12-01",
     "rainfall_mm": 21.4,
     "temp_c": 19.1,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Somali",
     "date": "2026-01-01",
     "rainfall_mm": 2.8,
     "temp_c": 18.1,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Somali",
     "date": "2026-02-01",
     "rainfall_mm": 1.4,
     "temp_c": 19.8,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Somali",
     "date": "2026-03-01",
     "rainfall_mm": 174.8,
     "temp_c": 21.5,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Somali",
     "date": "2026-04-01",
     "rainfall_mm": 88.2,
     "temp_c": 20.8,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Somali",
     "date": "2026-05-01",
     "rainfall_mm": 82.5,
     "temp_c": 21.6,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Somali",
     "date": "2026-06-01",
     "rainfall_mm": 12.3,
     "temp_c": 21.8,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Somali",
     "date": "2026-07-01",
     "rainfall_mm": 71.9,
     "temp_c": 21.7,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Somali",
     "date": "2026-08-01",
     "rainfall_mm": 83.4,
     "temp_c": 20.8,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Somali",
     "date": "2026-09-01",
     "rainfall_mm": 134.7,
     "temp_c": 20.9,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Somali",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Somali",
@@ -1005,84 +1005,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 34.8,
     "temp_c": 20.3,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "South Ethiopia",
     "date": "2025-12-01",
     "rainfall_mm": 41.2,
     "temp_c": 21.9,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "South Ethiopia",
     "date": "2026-01-01",
     "rainfall_mm": 13.0,
     "temp_c": 22.7,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "South Ethiopia",
     "date": "2026-02-01",
     "rainfall_mm": 21.3,
     "temp_c": 24.2,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "South Ethiopia",
     "date": "2026-03-01",
     "rainfall_mm": 337.9,
     "temp_c": 21.4,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "South Ethiopia",
     "date": "2026-04-01",
     "rainfall_mm": 191.7,
     "temp_c": 21.2,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "South Ethiopia",
     "date": "2026-05-01",
     "rainfall_mm": 207.7,
     "temp_c": 20.5,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "South Ethiopia",
     "date": "2026-06-01",
     "rainfall_mm": 47.1,
     "temp_c": 20.7,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "South Ethiopia",
     "date": "2026-07-01",
     "rainfall_mm": 89.6,
     "temp_c": 20.8,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "South Ethiopia",
     "date": "2026-08-01",
     "rainfall_mm": 46.2,
     "temp_c": 21.7,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "South Ethiopia",
     "date": "2026-09-01",
     "rainfall_mm": 90.6,
     "temp_c": 22.5,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "South Ethiopia",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "South Ethiopia",
@@ -1096,84 +1096,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 41.4,
     "temp_c": 16.3,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2025-12-01",
     "rainfall_mm": 112.8,
     "temp_c": 16.7,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-01-01",
     "rainfall_mm": 40.3,
     "temp_c": 16.9,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-02-01",
     "rainfall_mm": 46.8,
     "temp_c": 18.4,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-03-01",
     "rainfall_mm": 245.8,
     "temp_c": 18.1,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-04-01",
     "rainfall_mm": 242.7,
     "temp_c": 18.4,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-05-01",
     "rainfall_mm": 254.5,
     "temp_c": 18.4,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-06-01",
     "rainfall_mm": 195.3,
     "temp_c": 18.1,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-07-01",
     "rainfall_mm": 253.6,
     "temp_c": 17.3,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-08-01",
     "rainfall_mm": 320.8,
     "temp_c": 17.5,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-09-01",
     "rainfall_mm": 238.8,
     "temp_c": 18.1,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "South West Ethiopia Peoples",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "South West Ethiopia Peoples",
@@ -1187,84 +1187,84 @@
     "date": "2025-11-01",
     "rainfall_mm": 0.3,
     "temp_c": 15.9,
-    "enso": 26.79
+    "enso": 25.99
   },
   {
     "region": "Tigray",
     "date": "2025-12-01",
     "rainfall_mm": 6.5,
     "temp_c": 16.6,
-    "enso": 26.85
+    "enso": 25.99
   },
   {
     "region": "Tigray",
     "date": "2026-01-01",
     "rainfall_mm": 9.9,
     "temp_c": 15.9,
-    "enso": 26.77
+    "enso": 25.92
   },
   {
     "region": "Tigray",
     "date": "2026-02-01",
     "rainfall_mm": 0.0,
     "temp_c": 18.6,
-    "enso": 27.23
+    "enso": 26.55
   },
   {
     "region": "Tigray",
     "date": "2026-03-01",
     "rainfall_mm": 41.2,
     "temp_c": 19.9,
-    "enso": 27.84
+    "enso": 27.25
   },
   {
     "region": "Tigray",
     "date": "2026-04-01",
     "rainfall_mm": 64.2,
     "temp_c": 20.1,
-    "enso": 28.75
+    "enso": 28.23
   },
   {
     "region": "Tigray",
     "date": "2026-05-01",
     "rainfall_mm": 11.5,
     "temp_c": 21.9,
-    "enso": 29.27
+    "enso": 28.81
   },
   {
     "region": "Tigray",
     "date": "2026-06-01",
     "rainfall_mm": 2.1,
     "temp_c": 23.4,
-    "enso": 29.61
+    "enso": 29.17
   },
   {
     "region": "Tigray",
     "date": "2026-07-01",
     "rainfall_mm": 37.2,
     "temp_c": 22.2,
-    "enso": 29.45
+    "enso": 29.06
   },
   {
     "region": "Tigray",
     "date": "2026-08-01",
     "rainfall_mm": 229.4,
     "temp_c": 20.6,
-    "enso": 29.38
+    "enso": 29.05
   },
   {
     "region": "Tigray",
     "date": "2026-09-01",
     "rainfall_mm": 23.4,
     "temp_c": 20.4,
-    "enso": 29.51
+    "enso": 29.27
   },
   {
     "region": "Tigray",
     "date": "2026-10-01",
     "rainfall_mm": -30969.0,
     "temp_c": -999.0,
-    "enso": 29.69
+    "enso": 29.39
   },
   {
     "region": "Tigray",
